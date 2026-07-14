@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en" class="h-full">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Brandon Cui</title>
+    <meta name="description" content="Brandon Cui — CS & Computer Engineering student at USC, SWE intern" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>b</text></svg>" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'ui-sans-serif', 'system-ui'],
+              mono: ['JetBrains Mono', 'ui-monospace', 'monospace'],
+            },
+          },
+        },
+      };
+      // theme init (before paint)
+      (function () {
+        const saved = localStorage.getItem('theme');
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (saved === 'dark' || (!saved && prefersDark)) document.documentElement.classList.add('dark');
+      })();
+    </script>
+    <style>
+      html, body { font-feature-settings: "ss01", "cv11"; }
+      ::selection { background: #fde68a; color: #111; }
+      .dark ::selection { background: #facc15; color: #111; }
+    </style>
+  </head>
+  <body class="min-h-full bg-white text-neutral-900 dark:bg-neutral-950 dark:text-neutral-100 antialiased font-sans">
+    <main class="mx-auto max-w-2xl px-6 py-16 sm:py-24">
+      <!-- header -->
+      <header class="flex items-start justify-between gap-6">
+        <div>
+          <h1 class="text-2xl font-medium tracking-tight">Brandon Cui</h1>
+          <p class="mt-2 text-neutral-600 dark:text-neutral-400">
+            CE & CS @ USC · SWE intern
+          </p>
+        </div>
+        <button
+          id="theme-toggle"
+          aria-label="toggle theme"
+          class="rounded-full border border-neutral-200 dark:border-neutral-800 p-2 hover:bg-neutral-100 dark:hover:bg-neutral-900 transition-colors"
+        >
+          <svg class="h-4 w-4 hidden dark:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="h-4 w-4 block dark:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+      </header>
+
+      <!-- nav -->
+      <nav class="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm text-neutral-600 dark:text-neutral-400">
+        <a class="hover:text-neutral-900 dark:hover:text-neutral-100" href="#education">Education</a>
+        <a class="hover:text-neutral-900 dark:hover:text-neutral-100" href="#experience">Experience</a>
+        <a class="hover:text-neutral-900 dark:hover:text-neutral-100" href="#projects">Projects</a>
+        <a class="hover:text-neutral-900 dark:hover:text-neutral-100" href="#skills">Skills</a>
+        <a class="hover:text-neutral-900 dark:hover:text-neutral-100" href="#about">About</a>
+        <a class="hover:text-neutral-900 dark:hover:text-neutral-100" href="#links">Links</a>
+      </nav>
+
+      <!-- about -->
+      <section id="about" class="mt-12">
+        <h2 class="text-sm uppercase tracking-widest text-neutral-500 dark:text-neutral-500">About</h2>
+        <div class="mt-5 text-[15px] leading-relaxed text-neutral-700 dark:text-neutral-300">
+        <p>
+          I'm a software engineer and a student studying Computer Engineering & Computer Science at USC.
+          This summer, I'll be interning as a software developer at Journal Technologies, and
+          I'll be continuing my research on VLM reasoning at USC. When I'm not working or studying, I like to
+          play basketball, snowboard, or play the piano and guitar.
+        </p>
+        </div>
+      </section>
+
+      <!-- education -->
+      <section id="education" class="mt-12">
+        <h2 class="text-sm uppercase tracking-widest text-neutral-500 dark:text-neutral-500">Education</h2>
+        <ul class="mt-5 space-y-6">
+          <li>
+            <p>
+              <a class="underline decoration-neutral-300 dark:decoration-neutral-700 underline-offset-4 hover:decoration-neutral-900 dark:hover:decoration-neutral-200 transition-colors" href="https://www.usc.edu/" target="_blank" rel="noreferrer">University of Southern California</a>
+              <span class="text-neutral-500 dark:text-neutral-400">— B.S. Computer Engineering & Computer Science</span>
+            </p>
+            <p class="text-sm text-neutral-500 dark:text-neutral-400">2024 – 2028 · GPA 3.8/4.0</p>
+            <p class="mt-1 text-sm text-neutral-500 dark:text-neutral-400">Coursework: Intro to Programming, Data Structures and Object-Oriented Design, Discrete Methods in Computer Science, Intro to Embedded Systems, Distributed Systems for the Internet of Things, Full-Stack Web Development, Calculus III, Linear Algebra and Linear Differential Equations, Probability Theory</p>
+          </li>
+        </ul>
+      </section>
+
+      <!-- experience -->
+      <section id="experience" class="mt-12">
+        <h2 class="text-sm uppercase tracking-widest text-neutral-500 dark:text-neutral-500">Experience</h2>
+        <ul class="mt-5 space-y-6">
+          <li>
+            <p>
+              Incoming Software Engineer Intern at
+              <a class="underline decoration-neutral-300 dark:decoration-neutral-700 underline-offset-4 hover:decoration-neutral-900 dark:hover:decoration-neutral-200 transition-colors" href="#">Journal Technologies</a>
+            </p>
+            <p class="text-sm text-neutral-500 dark:text-neutral-400">June 2026 — Los Angeles, CA</p>
+          </li>
+          <li>
+            <p>
+              Undergraduate Research Assistant at
+              <a class="underline decoration-neutral-300 dark:decoration-neutral-700 underline-offset-4 hover:decoration-neutral-900 dark:hover:decoration-neutral-200 transition-colors" href="https://viterbi.usc.edu/" target="_blank" rel="noreferrer">USC Viterbi</a>
+            </p>
+            <p class="text-sm text-neutral-500 dark:text-neutral-400">Dec 2025 – Present — VLM reasoning benchmarks</p>
+          </li>
+          <li>
+            <p>
+              Lifeguard at
+              <a class="underline decoration-neutral-300 dark:decoration-neutral-700 underline-offset-4 hover:decoration-neutral-900 dark:hover:decoration-neutral-200 transition-colors" href="https://rwc.stanford.edu/" target="_blank" rel="noreferrer">Stanford Recreation and Wellness</a>
+            </p>
+            <p class="text-sm text-neutral-500 dark:text-neutral-400">Jul 2022 – Aug 2024 — Stanford, CA</p>
+          </li>
+        </ul>
+      </section>
+
+      <!-- projects -->
+      <section id="projects" class="mt-12">
+        <h2 class="text-sm uppercase tracking-widest text-neutral-500 dark:text-neutral-500">Projects</h2>
+        <ul class="mt-5 space-y-6">
+          <li>
+            <p>
+              <a class="underline decoration-neutral-300 dark:decoration-neutral-700 underline-offset-4 hover:decoration-neutral-900 dark:hover:decoration-neutral-200 transition-colors" href="https://github.com/brandoncuii/volt" target="_blank" rel="noreferrer">Volt — EV Trip Planner</a>
+              <span class="text-neutral-500 dark:text-neutral-400">— Full-stack EV trip planner computing optimal charging-stop routes across 2,700+ US Tesla Superchargers via a battery-aware A* graph search.</span>
+            </p>
+            <p class="text-sm text-neutral-500 dark:text-neutral-400">TypeScript, React, Node.js, AWS Lambda, DynamoDB, CDK</p>
+          </li>
+          <li>
+            <p>
+              <a class="underline decoration-neutral-300 dark:decoration-neutral-700 underline-offset-4 hover:decoration-neutral-900 dark:hover:decoration-neutral-200 transition-colors" href="https://github.com/brandoncuii/cs2-skin-pricer" target="_blank" rel="noreferrer">CS2 Skin Pricer</a>
+              <span class="text-neutral-500 dark:text-neutral-400">— LightGBM quantile-regression models trained on 2,700+ live CSFloat knife listings to predict fair-value price ranges and flag underpriced skins, fed by a self-labeling Raspberry Pi pipeline.</span>
+            </p>
+            <p class="text-sm text-neutral-500 dark:text-neutral-400">Python, LightGBM, pandas, SQLite, Streamlit, Raspberry Pi</p>
+          </li>
+          <li>
+            <p>
+              <a class="underline decoration-neutral-300 dark:decoration-neutral-700 underline-offset-4 hover:decoration-neutral-900 dark:hover:decoration-neutral-200 transition-colors" href="https://github.com/brandoncuii/usc-rate-my-dhall" target="_blank" rel="noreferrer">USC RateMyPlate</a>
+              <span class="text-neutral-500 dark:text-neutral-400">— Full-stack dining hall rating app for USC students; Playwright scraper auto-pulls daily menus.</span>
+            </p>
+            <p class="text-sm text-neutral-500 dark:text-neutral-400">TypeScript, Next.js, React, Tailwind CSS, Supabase</p>
+          </li>
+          <li>
+            <p>
+              <a class="underline decoration-neutral-300 dark:decoration-neutral-700 underline-offset-4 hover:decoration-neutral-900 dark:hover:decoration-neutral-200 transition-colors" href="https://github.com/brandoncuii/ee250-final-project" target="_blank" rel="noreferrer">IoT Posture Monitor</a>
+              <span class="text-neutral-500 dark:text-neutral-400">— Two-node real-time posture system streaming webcam metrics over MQTT to a Raspberry Pi.</span>
+            </p>
+            <p class="text-sm text-neutral-500 dark:text-neutral-400">Python, Flask, MQTT, Raspberry Pi, OpenCV, MediaPipe</p>
+          </li>
+          <li>
+            <p>
+              <a class="underline decoration-neutral-300 dark:decoration-neutral-700 underline-offset-4 hover:decoration-neutral-900 dark:hover:decoration-neutral-200 transition-colors" href="https://github.com/brandoncuii/nanoGPT" target="_blank" rel="noreferrer">nanoGPT</a>
+              <span class="text-neutral-500 dark:text-neutral-400">— ~10.8M param decoder-only transformer (6 blocks, 6 heads, 384 dim) trained char-level on Shakespeare.</span>
+            </p>
+            <p class="text-sm text-neutral-500 dark:text-neutral-400">Python, PyTorch</p>
+          </li>
+          <li>
+            <p>
+              <a class="underline decoration-neutral-300 dark:decoration-neutral-700 underline-offset-4 hover:decoration-neutral-900 dark:hover:decoration-neutral-200 transition-colors" href="https://github.com/brandoncuii/arduino-speed-trap" target="_blank" rel="noreferrer">Arduino Speed Trap</a>
+              <span class="text-neutral-500 dark:text-neutral-400">— Embedded vehicle speed trap on Arduino measuring pass-through speed between two sensors.</span>
+            </p>
+            <p class="text-sm text-neutral-500 dark:text-neutral-400">C, Arduino</p>
+          </li>
+        </ul>
+      </section>
+
+      <!-- skills -->
+      <section id="skills" class="mt-12">
+        <h2 class="text-sm uppercase tracking-widest text-neutral-500 dark:text-neutral-500">Skills</h2>
+        <ul class="mt-5 space-y-2 text-[15px]">
+          <li><span class="text-neutral-500 dark:text-neutral-400">Languages —</span> C/C++, Python, Java, JavaScript, TypeScript, HTML/CSS, SQL</li>
+          <li><span class="text-neutral-500 dark:text-neutral-400">Technologies —</span> React.js, Node.js, Express, Next.js, Flask, PyTorch, NumPy, pandas, Linux, Docker, Kubernetes</li>
+          <li><span class="text-neutral-500 dark:text-neutral-400">Tools —</span> Git, Vercel, PostgreSQL, Postman</li>
+        </ul>
+      </section>
+
+      <!-- links -->
+      <section id="links" class="mt-12">
+        <h2 class="text-sm uppercase tracking-widest text-neutral-500 dark:text-neutral-500">Links</h2>
+        <ul class="mt-5 flex flex-wrap items-center gap-3">
+          <li>
+            <a aria-label="email" title="email" href="mailto:brandoncui527@gmail.com"
+               class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-neutral-200 dark:border-neutral-800 text-neutral-700 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-900 hover:text-neutral-900 dark:hover:text-neutral-100 transition-colors">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            </a>
+          </li>
+          <li>
+            <a aria-label="github" title="github" href="https://github.com/brandoncuii" target="_blank" rel="noreferrer"
+               class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-neutral-200 dark:border-neutral-800 text-neutral-700 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-900 hover:text-neutral-900 dark:hover:text-neutral-100 transition-colors">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.99 5.24.99 11.51c0 4.86 3.15 8.98 7.52 10.43.55.1.75-.24.75-.53 0-.26-.01-.95-.01-1.86-3.06.66-3.71-1.48-3.71-1.48-.5-1.27-1.22-1.61-1.22-1.61-1-.69.08-.67.08-.67 1.1.08 1.68 1.13 1.68 1.13.98 1.68 2.57 1.2 3.2.92.1-.71.38-1.2.7-1.48-2.44-.28-5-1.22-5-5.43 0-1.2.43-2.18 1.13-2.95-.11-.28-.49-1.4.11-2.92 0 0 .92-.3 3.02 1.13.88-.24 1.82-.36 2.76-.36.94 0 1.88.12 2.76.36 2.1-1.43 3.02-1.13 3.02-1.13.6 1.52.22 2.64.11 2.92.7.77 1.13 1.75 1.13 2.95 0 4.22-2.57 5.15-5.02 5.42.39.34.74 1 .74 2.02 0 1.46-.01 2.64-.01 3 0 .29.2.64.76.53 4.36-1.46 7.51-5.58 7.51-10.43C23.01 5.24 18.27.5 12 .5z"/></svg>
+            </a>
+          </li>
+          <li>
+            <a aria-label="linkedin" title="linkedin" href="https://linkedin.com/in/brandoncuii/" target="_blank" rel="noreferrer"
+               class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-neutral-200 dark:border-neutral-800 text-neutral-700 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-900 hover:text-neutral-900 dark:hover:text-neutral-100 transition-colors">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.61 0 4.28 2.38 4.28 5.47v6.27zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
+            </a>
+          </li>
+          <li>
+            <a aria-label="phone" title="phone" href="tel:+16508624675"
+               class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-neutral-200 dark:border-neutral-800 text-neutral-700 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-900 hover:text-neutral-900 dark:hover:text-neutral-100 transition-colors">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.86 19.86 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.8a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.35 1.84.59 2.8.72A2 2 0 0 1 22 16.92z"/></svg>
+            </a>
+          </li>
+          <li>
+            <a aria-label="resume" title="resume" href="/resume.pdf"
+               class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-neutral-200 dark:border-neutral-800 text-neutral-700 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-900 hover:text-neutral-900 dark:hover:text-neutral-100 transition-colors">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8M8 17h5"/></svg>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <footer class="mt-16 text-xs text-neutral-500 dark:text-neutral-500">
+        <p>© <span id="year"></span> Brandon Cui · built from scratch</p>
+      </footer>
+    </main>
+
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+      const btn = document.getElementById('theme-toggle');
+      btn.addEventListener('click', () => {
+        const root = document.documentElement;
+        root.classList.toggle('dark');
+        localStorage.setItem('theme', root.classList.contains('dark') ? 'dark' : 'light');
+      });
+    </script>
+  </body>
+</html>
